@@ -1,0 +1,23 @@
+```python
+import random
+
+for i in range(10):
+    num = random.randint(1, 100)
+    if num % 2 == 0:
+        print(f"{num} is even")
+    else:
+        print(f"{num} is odd")
+
+fruits = ["apple", "banana", "cherry", "orange", "kiwi"]
+random.shuffle(fruits)
+print("Randomly shuffled list of fruits:", fruits)
+
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n-1)
+
+result = factorial(5)
+print("Factorial of 5 is:", result)
+```
